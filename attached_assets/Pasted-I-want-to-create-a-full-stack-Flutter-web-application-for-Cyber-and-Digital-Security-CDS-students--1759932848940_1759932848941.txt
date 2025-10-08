@@ -1,0 +1,38 @@
+I want to create a full-stack Flutter web application for Cyber and Digital Security (CDS) students. The app should be built for multiple user roles (Student, Teacher, Admin) and include real-time quiz and analytics features. I will provide all the necessary details.
+
+Please follow these steps exactly:
+
+1.  **Project Setup & Dependencies:**
+    -   Set up a new Flutter project for web.
+    -   Configure the project structure as follows:
+        `lib/
+        ├── core/
+        │   ├── models/
+        │   ├── providers/
+        │   ├── services/
+        │   └── theme/
+        ├── screens/
+        │   ├── auth/
+        │   ├── student/
+        │   ├── teacher/
+        │   └── admin/
+        └── main.dart`
+    -   Add the following dependencies to `pubspec.yaml` in the `dependencies` section: `firebase_core`, `firebase_auth`, `cloud_firestore`, `provider`, `lottie`, `google_fonts`, `flutter_svg`, `shared_preferences`, `path_provider`, `pdf`, `printing`, `intl`, `universal_html`, `connectivity_plus`, `device_info_plus`.
+    -   Add the following assets to `pubspec.yaml` and create the corresponding folders: `assets/images/`, `assets/animations/`, `assets/icons/`.
+
+2.  **Firebase Integration & Code Generation:**
+    -   Integrate the Firebase SDK for web.
+    -   Generate a `firebase_options.dart` file with a placeholder `web` configuration. I will provide the actual keys later.
+    -   Create the `main.dart` file with the correct Firebase initialization logic, including `WidgetsFlutterBinding.ensureInitialized()` and `Firebase.initializeApp()`.
+    -   Implement the initial multi-role routing in `main.dart`.
+
+3.  **Core Feature Development (Implement placeholder code):**
+    -   Create a basic **authentication system** in the `auth` folder. The system should include `login_screen.dart` and `signup_screen.dart` with simple UI elements (email/password text fields and buttons) and placeholder Firebase Auth calls.
+    -   Create a **Quiz Data Model** in `lib/core/models/quiz_model.dart`. The model should include fields for questions, options, correct answers, and a quiz ID.
+    -   Create a **Quiz Provider** in `lib/core/providers/quiz_provider.dart` to manage the quiz state.
+    -   Create a **User Management Screen** in `lib/screens/user_management_screen.dart` with a basic UI.
+
+4.  **Finalize and Prepare for Demo:**
+    -   Run `flutter clean` and `flutter pub get`.
+    -   Verify that the app builds successfully for the web.
+    -   Provide clear instructions on how to add my Firebase API keys and then run the app.
